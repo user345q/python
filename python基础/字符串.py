@@ -1,0 +1,20 @@
+#字符串居中
+s="---helloworld"
+print(s.center(20,"*"))#长度包含自身长度
+print(s.find("h"))#返回下标
+print(s.rfind("h"))#查找字符串右边部分的字符
+print(s.index("h"))#区别在于，查找失败结果不同，这个直接报错，find是返回-1
+print(s.rstrip("-"))#有lstrip，rstrip、strip分别删除左边右边和全部
+
+    #字符串的输出
+name="chen"
+age=20
+num=130930.1
+print("年龄是%d，名字是%s，电话是%f"%(age,name,num))#注意，占位符和实际数据之间没有逗号，用百分号代替
+print(f"年龄是{age}，名字是{name}，电话是{num}")#注意前面的f
+print("年龄是{0}，名字是{1}，电话是{2}".format(name,age,num))#012代表的是format中的顺序
+print("{0:*<20}".format("hello"))#顺序不可变，依此是占位符、左右对齐、占位宽度
+print("{0:,}".format(374837272))#三位一逗号
+print("{0:.5f}".format(3.74837272))#限制精度
+print("{0:.2}".format('helloworld'))#限制字符串长度
+print("{0:b},{0:d},{0:o},{0:x},{0:X}".format(37483))#二进制、十进制、八进制、小写16进制、大写16进制

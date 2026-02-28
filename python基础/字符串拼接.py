@@ -1,0 +1,5 @@
+str1=("hello")
+str2=("world")
+print(str1+str2)
+print(" ".join([str1, str2]))
+print("{0}{1}".format(str1,str2))

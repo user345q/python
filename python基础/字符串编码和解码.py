@@ -1,0 +1,9 @@
+s="伟大的中国梦"
+scode=s.encode("utf-8","ignore")#汉字占三格，第一参数为编码格式，第二参数为遇错策略
+print(scode)
+scode=scode.decode("utf-8","ignore")#遇错可选strict、replace、ignore
+print(scode)
+scode=scode.encode("gbk","strict")#汉字占两个字节，编码解码方式需要一一对应
+print(scode)
+scode=scode.decode("gbk","strict")
+print(scode)
